@@ -1,0 +1,137 @@
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    background-color: #f3f5f8;
+    color: #222;
+    font-family: 'Inter', Arial, sans-serif;
+    line-height: 1.6;
+}
+
+body a {
+    color: #0d6efd;
+    text-decoration: none;
+}
+
+body a:hover {
+    text-decoration: underline;
+}
+
+header {
+    background: #0d6efd;
+}
+
+.navbar-brand {
+    font-weight: 700;
+    letter-spacing: 0.02em;
+}
+
+.hero {
+    background: linear-gradient(135deg, #2b61d7, #4f4cd9);
+    color: white;
+    padding: 90px 20px;
+}
+
+.hero-text {
+    max-width: 700px;
+    margin: 0 auto;
+    font-size: 1.05rem;
+    opacity: 0.92;
+}
+
+.foto-perfil {
+    width: 200px;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 4px solid rgba(255, 255, 255, 0.45);
+    box-shadow: 0 14px 45px rgba(0, 0, 0, 0.18);
+}
+
+.content-section {
+    padding-top: 50px;
+    padding-bottom: 50px;
+}
+
+.section-title {
+    color: #1d2a4f;
+    font-weight: 700;
+    margin-bottom: 25px;
+}
+
+.info-card,
+.blocos-habilidade,
+.project-card,
+.custom-list .list-group-item {
+    border: none;
+    border-radius: 16px;
+}
+
+.info-card {
+    background: white;
+    border: 1px solid rgba(15, 23, 42, 0.08);
+}
+
+.bloco-habilidade {
+    background: white;
+    padding: 26px 20px;
+    border-radius: 14px;
+    text-align: center;
+    font-weight: 600;
+    box-shadow: 0 20px 45px rgba(15, 23, 42, 0.06);
+}
+
+.project-card {
+    border-radius: 18px;
+    box-shadow: 0 20px 50px rgba(15, 23, 42, 0.06);
+}
+
+.custom-list .list-group-item {
+    background: white;
+    margin-bottom: 12px;
+    padding: 18px 20px;
+}
+
+.form-contato {
+    max-width: 720px;
+    margin: auto;
+}
+
+.form-control,
+.btn {
+    border-radius: 12px;
+}
+
+.btn-primary {
+    background: #0d6efd;
+    border-color: #0d6efd;
+    padding: 12px 28px;
+    font-weight: 600;
+}
+
+.btn-primary:hover {
+    background: #0b5ed7;
+    border-color: #0b5ed7;
+}
+
+footer {
+    background: #111827;
+    color: #cbd5e1;
+    padding: 24px 0;
+}
+
+footer p {
+    margin: 0;
+}
+
+@media (max-width: 768px) {
+    .hero {
+        padding: 60px 16px;
+    }
+    .foto-perfil {
+        width: 170px;
+        height: 170px;
+    }
+}

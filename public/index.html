@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfólio Pessoal</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="CSS/style.css">
+</head>
+
+<body>
+    <header class="navbar navbar-expand-lg navbar-dark shadow-sm bg-primary">
+        <div class="container">
+            <a class="navbar-brand" href="#">Portfólio</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="menu">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="#sobre">Sobre</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#habilidades">Habilidades</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#projects">Projetos</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contato">Contato</a></li>
+                </ul>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero text-center">
+            <div class="container">
+                <h1>Felipe</h1>
+                <p class="hero-text">Desenvolvo sites e interfaces simples, com foco em usabilidade e desempenho.</p>
+                <a href="#projects" class="btn btn-light btn-lg mt-3">Ver projetos</a>
+            </div>
+        </section>
+
+        <section id="sobre" class="container content-section">
+            <div class="row align-items-center">
+                <div class="col-lg-7">
+                    <h2 class="section-title">Sobre mim</h2>
+                    <p>Sou estudante e apaixonado por web. Gosto de transformar ideias em páginas funcionais, responsivas e fáceis de usar.</p>
+                    <p>Atualmente estudo HTML, CSS, JavaScript e estou explorando boas práticas de frontend com Bootstrap.</p>
+                </div>
+                <div class="col-lg-5">
+                    <div class="info-card p-4 shadow-sm bg-white rounded">
+                        <p><strong>Localização:</strong> Brasil</p>
+                        <p><strong>Interessado em:</strong> sites, landing pages e pequenas aplicações</p>
+                        <p><strong>Disponível para:</strong> projetos de estudo e portfólio</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="habilidades" class="container content-section">
+            <h2 class="section-title">Habilidades</h2>
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <div class="bloco-habilidade">HTML semântico</div>
+                </div>
+                <div class="col-md-4">
+                    <div class="bloco-habilidade">CSS moderno e Bootstrap</div>
+                </div>
+                <div class="col-md-4">
+                    <div class="bloco-habilidade">JavaScript para interações</div>
+                </div>
+            </div>
+        </section>
+
+        <section id="projects" class="container content-section">
+            <h2 class="section-title">Projetos</h2>
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <article class="card project-card p-4">
+                        <h5>Site institucional</h5>
+                        <p>Uma página limpa para apresentação de serviços com seções claras e navegação simples.</p>
+                    </article>
+                </div>
+                <div class="col-md-4">
+                    <article class="card project-card p-4">
+                        <h5>Portfólio pessoal</h5>
+                        <p>Layout responsivo com detalhes visuais suaves e foco em conteúdo e experiência.</p>
+                    </article>
+                </div>
+                <div class="col-md-4">
+                    <article class="card project-card p-4">
+                        <h5>Landing page</h5>
+                        <p>Conceito de página de produto com chamadas para ação e apresentação objetiva.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section id="formacao" class="container content-section">
+            <h2 class="section-title">Formação</h2>
+            <ul class="list-group custom-list">
+                <li class="list-group-item">Ensino Médio / Técnico</li>
+                <li class="list-group-item">Cursos de HTML e CSS</li>
+                <li class="list-group-item">Estudos em JavaScript básico</li>
+            </ul>
+        </section>
+
+        <section id="contato" class="container content-section">
+            <h2 class="section-title">Contato</h2>
+            <p class="mb-4">Se quiser conversar sobre um projeto ou estudo, envie uma mensagem.</p>
+            <form class="form-contato">
+                <div class="row g-3">
+                    <div class="col-md-6">
+                        <label for="nome" class="form-label">Nome</label>
+                        <input id="nome" name="nome" type="text" class="form-control" placeholder="Seu nome" required>
+                    </div>
+                    <div class="col-md-6">
+                        <label for="email" class="form-label">E-mail</label>
+                        <input id="email" name="email" type="email" class="form-control" placeholder="seu@email.com" required>
+                    </div>
+                </div>
+                <div class="mb-3 mt-3">
+                    <label for="mensagem" class="form-label">Mensagem</label>
+                    <textarea id="mensagem" name="mensagem" class="form-control" rows="4" placeholder="Escreva sua mensagem" required></textarea>
+                </div>
+                <button type="submit" class="btn btn-primary">Enviar mensagem</button>
+            </form>
+        </section>
+    </main>
+
+    <footer class="footer text-center">
+        <div class="container py-4">
+            <p>© 2026 - Portfólio pessoal</p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="JS/script.js"></script>
+</body>
+
+</html>
